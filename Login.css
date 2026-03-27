@@ -1,0 +1,93 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-container{
+  display:flex;
+  height:100vh;
+}
+
+/* LEFT */
+.login-left{
+  width:45%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:white;
+}
+
+.login-box{
+  width:350px;
+}
+
+.login-box h2{
+  margin-bottom:5px;
+}
+
+.subtitle{
+  color:gray;
+  margin-bottom:25px;
+}
+
+.login-box input{
+  width:100%;
+  padding:12px;
+  margin-bottom:18px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.password-field{
+  position:relative;
+}
+
+.password-field span{
+  position:absolute;
+  right:10px;
+  top:12px;
+  cursor:pointer;
+}
+
+.forgot{
+  text-align:right;
+  margin-bottom:20px;
+}
+
+.forgot a{
+  text-decoration:none;
+  color:#007bff;
+  font-size:14px;
+}
+
+.login-btn{
+  width:100%;
+  padding:12px;
+  background:#007bff;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+/* RIGHT IMAGE */
+.right-side{
+  width:55%;
+  background-image:url("https://images.unsplash.com/photo-1551434678-e076c223a692");
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+.overlay{
+  position:absolute;
+  bottom:50px;
+  left:50px;
+  color:white;
+}
+
+.overlay h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
