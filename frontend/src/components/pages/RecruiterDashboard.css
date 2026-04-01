@@ -1,0 +1,95 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1551434678-e076c223a692")
+    no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dashboard-box {
+  width: 90%;
+  max-width: 1100px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+.dashboard-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.job-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.job-form textarea {
+  grid-column: span 2;
+  height: 80px;
+  resize: none;
+}
+
+.job-form input,
+.job-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.job-form button {
+  grid-column: span 2;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.job-form button:hover {
+  background: #0056b3;
+}
+
+.jobs-list {
+  margin-top: 20px;
+}
+
+.job-card {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.job-card h4 {
+  margin: 0;
+}
+
+.job-card span {
+  font-size: 14px;
+  color: #555;
+}
+
+.delete-btn {
+  width: 100px;
+  padding: 8px;
+  margin-top: 8px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}

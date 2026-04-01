@@ -1,0 +1,82 @@
+.candidate-wrapper{
+min-height:100vh;
+background:#f4f6fb;
+padding-bottom:40px;
+}
+
+/* Header */
+.profile-header{
+height:160px;
+background:linear-gradient(135deg,#2563eb,#1e40af);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+position:relative;
+z-index:1;
+}
+
+.avatar{
+width:90px;
+height:90px;
+border-radius:50%;
+background:white;
+color:#2563eb;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:40px;
+margin-top:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Form Card */
+.profile-form{
+background:white;
+width:500px;
+margin:20px auto;   /* <-- remove negative margin */
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+position:relative;
+z-index:2;
+}
+
+.profile-form input{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+.profile-form h4{
+margin:15px 0;
+color:#2563eb;
+}
+
+.profile-form button{
+width:100%;
+padding:12px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.profile-form button:hover{
+background:#1e40af;
+}
+
+.profile-card{
+background:white;
+width:500px;
+margin:20px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}

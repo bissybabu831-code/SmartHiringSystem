@@ -1,0 +1,213 @@
+/* MAIN WRAPPER */
+.home-wrapper {
+  background: #f3f2ef;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #0073b1;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 25px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-icons span:hover {
+  color: #0073b1;
+}
+
+
+/* SEARCH */
+.search {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  width: 220px;
+  background: #eef3f8;
+}
+
+
+/* MINI PROFILE */
+.profile-mini {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.mini-avatar {
+  width: 35px;
+  height: 35px;
+  background: #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* BODY LAYOUT */
+.home-body {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+/* LEFT SIDEBAR */
+.left-sidebar {
+  width: 220px;   /* small width */
+}
+
+.profile-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 10px;  /* reduce */
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.cover {
+  height: 50px;   /* smaller */
+  background: #0073b1;
+}
+
+.avatar {
+  width: 55px;    /* smaller avatar */
+  height: 55px;
+  background: #ddd;
+  border-radius: 50%;
+  margin: -28px auto 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.profile-card h3 {
+  font-size: 14px;   /* smaller text */
+  margin: 4px 0;
+}
+
+.profile-card p {
+  font-size: 12px;
+  color: gray;
+}
+
+.profile-card button {
+  margin-top: 8px;
+  padding: 4px 10px;  /* smaller button */
+  border: none;
+  border-radius: 20px;
+  background: #0073b1;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* CENTER FEED */
+.feed {
+  width: 500px;
+}
+
+.create-post input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: white;
+}
+
+
+/* JOB CARD */
+.job-post {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.08);
+}
+
+.job-post h4 {
+  font-size: 13px;
+  color: gray;
+}
+
+.job-post h3 {
+  margin: 5px 0;
+}
+
+.job-post p {
+  font-size: 14px;
+  color: #444;
+}
+
+
+/* JOB ACTION BUTTONS */
+.job-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.job-actions button {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #0073b1;
+  background: white;
+  cursor: pointer;
+}
+
+.job-actions button:hover {
+  background: #0073b1;
+  color: white;
+}
+
+
+/* RIGHT SIDEBAR */
+.right-sidebar {
+  width: 250px;
+}
+
+.suggestion {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.08);
+}
+
+.suggestion h4 {
+  margin-bottom: 10px;
+}
+
+.suggestion p {
+  font-size: 14px;
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+.suggestion p:hover {
+  color: #0073b1;
+}
